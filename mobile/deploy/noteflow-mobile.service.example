@@ -1,0 +1,17 @@
+[Unit]
+Description=NoteFlow Mobile PWA Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=<your-user>
+WorkingDirectory=/mnt/NoteFlow_Mobile
+Environment=NOTES_DIR=/path/to/your/notes
+Environment=PORT=3457
+ExecStart=/usr/bin/node /mnt/NoteFlow_Mobile/server.js
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

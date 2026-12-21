@@ -1,0 +1,12 @@
+node_modules/
+dist/
+src-tauri/target/
+.cargo-target/
+.DS_Store
+*.log
+mobile/notes/
+mobile/node_modules/
+.env
+settings.json
+mobile/deploy/noteflow-mobile.service
+mobile/docker-compose.yml
