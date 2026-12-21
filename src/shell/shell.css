@@ -2646,28 +2646,28 @@ html.is-december-snow .status-bar::before {
   z-index: 0;
 }
 
-html.is-december .dash-christmas-tree-light {
+html.is-december-snow .dash-christmas-tree-light {
   display: block;
 }
 
-html.is-december[data-theme="dark"] .dash-christmas-tree-light {
+html.is-december-snow[data-theme="dark"] .dash-christmas-tree-light {
   display: none;
 }
 
-html.is-december[data-theme="dark"] .dash-christmas-tree-dark {
+html.is-december-snow[data-theme="dark"] .dash-christmas-tree-dark {
   display: block;
 }
 
 /* December-only Title Bar Frost Effect across all apps */
-html.is-december .top-bar,
-html.is-december .nf-topbar,
-html.is-december .tf-topbar {
+html.is-december-snow .top-bar,
+html.is-december-snow .nf-topbar,
+html.is-december-snow .tf-topbar {
   position: relative;
 }
 
-html.is-december .top-bar::before,
-html.is-december .nf-topbar::before,
-html.is-december .tf-topbar::before {
+html.is-december-snow .top-bar::before,
+html.is-december-snow .nf-topbar::before,
+html.is-december-snow .tf-topbar::before {
   content: '';
   position: absolute;
   inset: 0;
@@ -2683,9 +2683,9 @@ html.is-december .tf-topbar::before {
   background-size: 180px 100%, 180px 100%, 100% 100%, 100% 100%;
 }
 
-html.is-december[data-theme="dark"] .top-bar::before,
-html.is-december[data-theme="dark"] .nf-topbar::before,
-html.is-december[data-theme="dark"] .tf-topbar::before {
+html.is-december-snow[data-theme="dark"] .top-bar::before,
+html.is-december-snow[data-theme="dark"] .nf-topbar::before,
+html.is-december-snow[data-theme="dark"] .tf-topbar::before {
   background-image:
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 64' preserveAspectRatio='xMinYMid slice'%3E%3Cg stroke='%23e0f2fe' stroke-opacity='0.38' stroke-width='0.26' fill='none'%3E%3Cpath d='M0,1 L11,9 M4,10 L12,2 M1,14 L9,12 M7,4 L15,11 M13,1 L10,12 M16,7 L23,3 M2,20 L11,25 M7,18 L3,27 M0,28 L9,24 M5,30 L12,37 M1,36 L8,33 M9,29 L15,24 M2,41 L11,45 M8,39 L4,49 M0,50 L10,47 M5,54 L14,49 M1,58 L12,62 M4,63 L9,52 M11,56 L19,63 M14,61 L22,55 M18,58 L25,63 M23,59 L31,56 M11,44 L17,51 M16,35 L22,42 M13,17 L20,14 M19,8 L25,13 M6,0 L2,9 M21,51 L27,46 M10,21 L16,18 M25,63 L33,60'/%3E%3C/g%3E%3Cg stroke='%23ffffff' stroke-opacity='0.48' stroke-width='0.2' fill='none'%3E%3Cpath d='M1,4 L9,1 M0,9 L7,14 M6,13 L13,8 M2,24 L8,20 M4,33 L10,39 M1,46 L8,51 M3,56 L11,52 M8,62 L15,57 M14,54 L21,60 M18,48 L24,52 M11,5 L18,9 M15,29 L21,26'/%3E%3C/g%3E%3Cg fill='%23ffffff' fill-opacity='0.66'%3E%3Ccircle cx='2' cy='2' r='0.35'/%3E%3Ccircle cx='5' cy='4' r='0.3'/%3E%3Ccircle cx='8' cy='2' r='0.28'/%3E%3Ccircle cx='12' cy='4' r='0.26'/%3E%3Ccircle cx='16' cy='3' r='0.24'/%3E%3Ccircle cx='21' cy='5' r='0.22'/%3E%3Ccircle cx='3' cy='9' r='0.32'/%3E%3Ccircle cx='7' cy='8' r='0.28'/%3E%3Ccircle cx='11' cy='10' r='0.25'/%3E%3Ccircle cx='16' cy='9' r='0.22'/%3E%3Ccircle cx='2' cy='15' r='0.3'/%3E%3Ccircle cx='6' cy='14' r='0.26'/%3E%3Ccircle cx='10' cy='17' r='0.24'/%3E%3Ccircle cx='4' cy='21' r='0.28'/%3E%3Ccircle cx='8' cy='23' r='0.24'/%3E%3Ccircle cx='2' cy='28' r='0.3'/%3E%3Ccircle cx='6' cy='30' r='0.25'/%3E%3Ccircle cx='3' cy='35' r='0.28'/%3E%3Ccircle cx='8' cy='37' r='0.24'/%3E%3Ccircle cx='2' cy='42' r='0.3'/%3E%3Ccircle cx='6' cy='44' r='0.26'/%3E%3Ccircle cx='11' cy='42' r='0.24'/%3E%3Ccircle cx='3' cy='48' r='0.32'/%3E%3Ccircle cx='8' cy='49' r='0.28'/%3E%3Ccircle cx='14' cy='47' r='0.24'/%3E%3Ccircle cx='2' cy='54' r='0.34'/%3E%3Ccircle cx='6' cy='55' r='0.3'/%3E%3Ccircle cx='11' cy='53' r='0.26'/%3E%3Ccircle cx='17' cy='52' r='0.24'/%3E%3Ccircle cx='22' cy='55' r='0.22'/%3E%3Ccircle cx='3' cy='60' r='0.38'/%3E%3Ccircle cx='8' cy='59' r='0.32'/%3E%3Ccircle cx='13' cy='60' r='0.28'/%3E%3Ccircle cx='18' cy='58' r='0.26'/%3E%3Ccircle cx='24' cy='60' r='0.24'/%3E%3Ccircle cx='29' cy='58' r='0.22'/%3E%3Ccircle cx='34' cy='61' r='0.2'/%3E%3C/g%3E%3C/svg%3E"),
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 64' preserveAspectRatio='xMaxYMid slice'%3E%3Cg stroke='%23e0f2fe' stroke-opacity='0.38' stroke-width='0.26' fill='none'%3E%3Cpath d='M180,1 L169,9 M176,10 L168,2 M179,14 L171,12 M173,4 L165,11 M167,1 L170,12 M164,7 L157,3 M178,20 L169,25 M173,18 L177,27 M180,28 L171,24 M175,30 L168,37 M179,36 L172,33 M171,29 L165,24 M178,41 L169,45 M172,39 L176,49 M180,50 L170,47 M175,54 L166,49 M179,58 L168,62 M176,63 L171,52 M169,56 L161,63 M166,61 L158,55 M162,58 L155,63 M157,59 L149,56 M169,44 L163,51 M164,35 L158,42 M167,17 L160,14 M161,8 L155,13 M174,0 L178,9 M159,51 L153,46 M170,21 L164,18 M155,63 L147,60'/%3E%3C/g%3E%3Cg stroke='%23ffffff' stroke-opacity='0.48' stroke-width='0.2' fill='none'%3E%3Cpath d='M179,4 L171,1 M180,9 L173,14 M174,13 L167,8 M178,24 L172,20 M176,33 L170,39 M179,46 L172,51 M177,56 L169,52 M172,62 L165,57 M166,54 L159,60 M162,48 L156,52 M169,5 L162,9 M165,29 L159,26'/%3E%3C/g%3E%3Cg fill='%23ffffff' fill-opacity='0.66'%3E%3Ccircle cx='178' cy='2' r='0.35'/%3E%3Ccircle cx='175' cy='4' r='0.3'/%3E%3Ccircle cx='172' cy='2' r='0.28'/%3E%3Ccircle cx='168' cy='4' r='0.26'/%3E%3Ccircle cx='164' cy='3' r='0.24'/%3E%3Ccircle cx='159' cy='5' r='0.22'/%3E%3Ccircle cx='177' cy='9' r='0.32'/%3E%3Ccircle cx='173' cy='8' r='0.28'/%3E%3Ccircle cx='169' cy='10' r='0.25'/%3E%3Ccircle cx='164' cy='9' r='0.22'/%3E%3Ccircle cx='178' cy='15' r='0.3'/%3E%3Ccircle cx='174' cy='14' r='0.26'/%3E%3Ccircle cx='170' cy='17' r='0.24'/%3E%3Ccircle cx='176' cy='21' r='0.28'/%3E%3Ccircle cx='172' cy='23' r='0.24'/%3E%3Ccircle cx='178' cy='28' r='0.3'/%3E%3Ccircle cx='174' cy='30' r='0.25'/%3E%3Ccircle cx='177' cy='35' r='0.28'/%3E%3Ccircle cx='172' cy='37' r='0.24'/%3E%3Ccircle cx='178' cy='42' r='0.3'/%3E%3Ccircle cx='174' cy='44' r='0.26'/%3E%3Ccircle cx='169' cy='42' r='0.24'/%3E%3Ccircle cx='177' cy='48' r='0.32'/%3E%3Ccircle cx='172' cy='49' r='0.28'/%3E%3Ccircle cx='166' cy='47' r='0.24'/%3E%3Ccircle cx='178' cy='54' r='0.34'/%3E%3Ccircle cx='174' cy='55' r='0.3'/%3E%3Ccircle cx='169' cy='53' r='0.26'/%3E%3Ccircle cx='163' cy='52' r='0.24'/%3E%3Ccircle cx='158' cy='55' r='0.22'/%3E%3Ccircle cx='177' cy='60' r='0.38'/%3E%3Ccircle cx='172' cy='59' r='0.32'/%3E%3Ccircle cx='167' cy='60' r='0.28'/%3E%3Ccircle cx='162' cy='58' r='0.26'/%3E%3Ccircle cx='156' cy='60' r='0.24'/%3E%3Ccircle cx='151' cy='58' r='0.22'/%3E%3Ccircle cx='146' cy='61' r='0.2'/%3E%3C/g%3E%3C/svg%3E"),

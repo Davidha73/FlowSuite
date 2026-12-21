@@ -2,6 +2,8 @@
 
 FlowSuite is a unified desktop productivity suite built with **Tauri v2**, **Vite**, and **Rust**, bringing documents, whiteboards, notes, tasks, and email together in a single workspace.
 
+![FlowSuite Dashboard](docs/screenshots/FlowSuite_1.png)
+
 ## Apps Included
 
 - **WordFlow** — Rich-text documents, Markdown, HTML, `.docx` import/export, starter templates, spellcheck & grammar checking (`harper-core`), and direct email sending/reading.
