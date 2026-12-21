@@ -7,9 +7,21 @@ FlowSuite is a unified desktop productivity suite built with **Tauri v2**, **Vit
 ## Apps Included
 
 - **WordFlow** — Rich-text documents, Markdown, HTML, `.docx` import/export, starter templates, spellcheck & grammar checking (`harper-core`), and direct email sending/reading.
+
+  ![WordFlow](docs/screenshots/WordFlow_1.png)
+
 - **BoardFlow** — Infinite whiteboard canvas with shapes, sticky notes, frames, connectors, grid/minimap, PDF/print export, SVG/PNG export, and native `.bof` files (JSON-based, also compatible with `.board` and `.json`).
+
+  ![BoardFlow](docs/screenshots/BoardFlow_1.png)
+
 - **NoteFlow** — Quick cards, checklists, reminders, internal links, password-locked notebooks (PBKDF2-SHA256 + AES-GCM), and optional mobile companion sync (`mobile/`).
+
+  ![NoteFlow](docs/screenshots/NoteFlow_1.png)
+
 - **TaskFlow** — Project management with Kanban boards, checklists, due-date reminders, calendar view, and linked FlowSuite documents.
+
+  ![TaskFlow](docs/screenshots/TaskFlow_1.png)
+
 - **MailFlow** — Gmail IMAP/SMTP inbox & reader with labels, attachments, rich-text email signatures, internal contacts, unread badge polling (configurable interval), and WordFlow read-only viewing.
 
 ## Workspace Features
